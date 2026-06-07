@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riazuacuy - E-Commerce Official</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="top-bar">
+            <div class="logo">
+                <a href="#" id="logo-brand">BELANJA LEBIH MUDAH DAN LEBIH MURAH</a>
+            </div>
+            <div class="contact-info">
+                <span class="clickable-info" id="menu-telepon"><i class="fa-solid fa-phone"></i> Telepon</span>
+                <span class="clickable-info" id="menu-email"><i class="fa-solid fa-envelope"></i> E-Mail</span>
+            </div>
+            <div class="user-actions">
+                <a href="#" class="profile-trigger-btn" id="menu-profile">
+                    <i class="fa-solid fa-user-gear"></i> PROFIL SAYA
+                </a>
+                <i class="fa-solid fa-magnifying-glass icon-btn" id="menu-search"></i>
+                <div class="cart-wrapper" id="menu-cart">
+                    <i class="fa-solid fa-cart-shopping icon-btn"></i>
+                    <span id="cart-counter">0</span>
+                </div>
+            </div>
+        </div>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#" id="nav-home">HOME</a></li>
+                <li><a href="#" id="nav-product" class="active">PRODUCT</a></li>
+                <li><a href="#" id="nav-artikel">ARTIKEL</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <h1 id="banner-title">PRODUCT</h1>
+    </section>
+
+    <main class="main-container">
+        <aside class="sidebar">
+            <h3 class="section-title">KATEGORI</h3>
+            <ul class="category-list">
+                <li><a href="#" class="category-link active-cat" data-cat="all">SEMUA PRODUK</a></li>
+                <li><a href="#" class="category-link" data-cat="pakaian">PAKAIAN</a></li>
+                <li><a href="#" class="category-link" data-cat="sepatu">SEPATU</a></li>
+                <li><a href="#" class="category-link" data-cat="tas">TAS & BACKPACK</a></li>
+                <li><a href="#" class="category-link" data-cat="aksesoris">AKSESORIS</a></li>
+            </ul>
+        </aside>
+
+        <section class="products-section">
+            <h3 class="section-title" id="content-title">PRODUK</h3>
+            <div id="dynamic-content-area">
+                <div class="product-grid" id="main-product-grid"></div>
+            </div>
+        </section>
+    </main>
+
+    <div class="chatbot-wrapper" id="chatbot-container">
+        <button class="chatbot-toggle-btn" id="chatbot-toggle">
+            <i class="fa-solid fa-comments"></i>
+        </button>
+        
+        <div class="chatbot-window" id="chatbot-window">
+            <div class="chatbot-header">
+                <div class="chatbot-avatar">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <div class="chatbot-title-info">
+                    <h4>Riazu Assistant</h4>
+                    <span class="status-online">Online</span>
+                </div>
+                <button class="chatbot-close-btn" id="chatbot-close">&times;</button>
+            </div>
+            <div class="chatbot-messages" id="chatbot-messages">
+                <div class="msg-bubble bot-msg">
+                    Halo! Selamat datang di Riazuacuy Store. Ada yang bisa saya bantu hari ini?
+                </div>
+            </div>
+            <div class="chatbot-input-area">
+                <input type="text" id="chatbot-input" placeholder="Ketik pesan Anda di sini...">
+                <button id="chatbot-send"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <div id="interactive-modal" class="modal-overlay">
+        <div class="modal-box">
+            <span class="close-modal-btn">&times;</span>
+            <div id="modal-content-placeholder"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
